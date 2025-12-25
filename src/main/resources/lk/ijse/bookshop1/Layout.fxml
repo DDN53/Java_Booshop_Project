@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.bookshop1.controller.LayoutController">
+   <left>
+      <VBox alignment="TOP_CENTER" prefHeight="583.0" prefWidth="235.0" style="-fx-background-color: #3e1260;" BorderPane.alignment="CENTER">
+         <children>
+            <Button fx:id="customerBtn" mnemonicParsing="false" onAction="#clickCustomerNav" prefHeight="80.0" prefWidth="130.0" style="-fx-background-color: #be92df;" text="Customer" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin>
+               <textFill>
+                  <LinearGradient endX="0.10606064579703592" endY="0.6515151497089502" startX="0.7575757485447507" startY="0.2916667678139428">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.23956931359353972">
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.821052610874176" green="0.10339181125164032" blue="0.7134035229682922" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#clickItemNav" prefHeight="80.0" prefWidth="130.0" style="-fx-background-color: #be92df;" text="Item" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin>
+               <textFill>
+                  <LinearGradient endX="0.10606064579703592" endY="0.6515151497089502" startX="0.7575757485447507" startY="0.2916667678139428">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.23956931359353972">
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.821052610874176" green="0.10339181125164032" blue="0.7134035229682922" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#clickOrderNav" prefHeight="80.0" prefWidth="130.0" style="-fx-background-color: #be92df;" text="Order" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin>
+               <textFill>
+                  <LinearGradient endX="0.10606064579703592" endY="0.6515151497089502" startX="0.7575757485447507" startY="0.2916667678139428">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.23956931359353972">
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.821052610874176" green="0.10339181125164032" blue="0.7134035229682922" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#clickSupplierNav" prefHeight="80.0" prefWidth="130.0" style="-fx-background-color: #be92df;" text="Supplier" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin>
+               <textFill>
+                  <LinearGradient endX="0.10606064579703592" endY="0.6515151497089502" startX="0.7575757485447507" startY="0.2916667678139428">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.23956931359353972">
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.821052610874176" green="0.10339181125164032" blue="0.7134035229682922" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#clickUserNav" prefHeight="80.0" prefWidth="130.0" style="-fx-background-color: #be92df;" text="User" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin>
+               <textFill>
+                  <LinearGradient endX="0.10606064579703592" endY="0.6515151497089502" startX="0.7575757485447507" startY="0.2916667678139428">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.23956931359353972">
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.821052610874176" green="0.10339181125164032" blue="0.7134035229682922" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+            <Button mnemonicParsing="false" onAction="#clickEmployeeNav" prefHeight="80.0" prefWidth="130.0" style="-fx-background-color: #be92df;" text="Employee" textAlignment="CENTER">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="10.0" top="10.0" />
+               </VBox.margin>
+               <textFill>
+                  <LinearGradient endX="0.10606064579703592" endY="0.6515151497089502" startX="0.7575757485447507" startY="0.2916667678139428">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="0.23956931359353972">
+                           <color>
+                              <Color red="0.09300000220537186" green="0.09831086546182632" blue="0.9300000071525574" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="0.821052610874176" green="0.10339181125164032" blue="0.7134035229682922" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </LinearGradient>
+               </textFill>
+            </Button>
+         </children>
+      </VBox>
+   </left>
+   <right>
+      <AnchorPane fx:id="Maincontroller" prefHeight="591.0" prefWidth="770.0" style="-fx-background-color: #ffffff;" BorderPane.alignment="CENTER" />
+   </right>
+</BorderPane>

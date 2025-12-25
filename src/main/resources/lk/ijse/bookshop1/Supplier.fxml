@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="lk.ijse.bookshop1.controller.SupplierController">
+   <children>
+      <AnchorPane layoutX="155.0" layoutY="119.0" prefHeight="200.0" prefWidth="200.0">
+         <children>
+            <TextField layoutX="112.0" layoutY="87.0" />
+            <Text layoutX="41.0" layoutY="35.0" strokeType="OUTSIDE" strokeWidth="0.0" text="997787" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
